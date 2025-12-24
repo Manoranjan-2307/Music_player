@@ -1,0 +1,114 @@
+<!-- ...existing code... -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Music</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="nav-inner">
+        <a class="brand" href="#">music</a>
+        <nav aria-label="Primary">
+          <ul class="nav-links">
+            <li><a href="#" class="is-active">Home</a></li>
+            <li><a href="#">Artists</a></li>
+            <li><a href="#">Downloads</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Login / Register</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <h1>Feel the music.</h1>
+        <p>Curated mixes for work, chill, and late nights.</p>
+        <div class="hero-actions">
+          <button class="btn primary">Play something</button>
+          <div class="search">
+            <input type="search" placeholder="Search songs, artists..." aria-label="Search music" />
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <h2>Trending now</h2>
+          <a href="#" class="link">See all</a>
+        </div>
+        <div class="grid">
+          <article class="tile">
+            <div class="cover c1" aria-hidden="true"></div>
+            <h3>Viral Hits 2025</h3>
+            <p>Latest Hits</p>
+            <button class="btn ghost">Play</button>
+          </article>
+          <article class="tile">
+            <div class="cover c2" aria-hidden="true"></div>
+            <h3>Daily Hype</h3>
+            <p>Trending Now</p>
+            <button class="btn ghost">Play</button>
+          </article>
+          <article class="tile">
+            <div class="cover c3" aria-hidden="true"></div>
+            <h3>Fresh Finds</h3>
+            <p>New Releases</p>
+            <button class="btn ghost">Play</button>
+          </article>
+          <article class="tile">
+            <div class="cover c4" aria-hidden="true"></div>
+            <h3>Top Hits Now</h3>
+            <p>Top Charts</p>
+            <button class="btn ghost">Play</button>
+          </article>
+          <article class="tile">
+            <div class="cover c5" aria-hidden="true"></div>
+            <h3>Weekend Vibes</h3>
+            <p>Unplugged</p>
+            <button class="btn ghost">Play</button>
+          </article>
+          <article class="tile">
+            <div class="cover c6" aria-hidden="true"></div>
+            <h3>Chart Breakers</h3>
+            <p>Electro Pop</p>
+            <button class="btn ghost">Play</button>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <h2>Moods & genres</h2>
+        </div>
+        <div class="chips">
+          <button class="chip">Chill</button>
+          <button class="chip">Focus</button>
+          <button class="chip">Party</button>
+          <button class="chip">Romance</button>
+          <button class="chip">Workout</button>
+          <button class="chip">Indie</button>
+        </div>
+      </section>
+    </main>
+
+    <div class="mini-player" role="region" aria-label="Player">
+      <div class="controls">
+        <button class="icon" aria-label="Previous">⏮</button>
+        <button class="icon play" aria-label="Play/Pause">▶</button>
+        <button class="icon" aria-label="Next">⏭</button>
+      </div>
+      <div class="track">
+        <div class="meta">
+          <strong>Midnight Drive</strong>
+          <span>Neon City</span>
+        </div>
+        <input type="range" min="0" max="100" value="30" aria-label="Progress" />
+      </div>
+      <span class="time">1:23 / 3:44</span>
+    </div>
+  </body>
+</html>
